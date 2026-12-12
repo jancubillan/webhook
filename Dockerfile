@@ -1,6 +1,6 @@
 FROM rockylinux:9 AS build
 
-ENV SERIAL=1737
+ENV SERIAL=1738
 
 RUN yum clean all && \
     yum makecache && \
